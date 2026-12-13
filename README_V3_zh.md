@@ -129,7 +129,7 @@ DX下半部分同理，为灯槽布光预留空间
 </p>
 
 
-外接供电 pd诱骗 3.5mm音频输出     (Layout第一版,待测试)
+外接供电 pd诱骗 3.5mm音频输出     (Layout第一版,26.11.10已通过打样测试)
 
 <p align="center">
 <img src="assets/v3-whats-new/image20.jpeg" width="245" alt="丝印图案出处: Pixiv @gzx7302 — 1" />
